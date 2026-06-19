@@ -1,0 +1,331 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+   
+}
+
+body{
+  cursor: none;
+}
+
+.cursor-dot {
+  width: 8px;
+  height: 8px;
+  background: white;
+  position: fixed;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 10000;
+}
+
+/* Circle follower */
+.cursor-circle {
+  width: 40px;
+  height: 40px;
+  border: 2px solid whitesmoke;
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  z-index: 9999;
+  transition: transform 0.2s ease, background 0.3s;
+}
+
+.navbar{
+height:auto;
+display: flex;
+flex-wrap: wrap;
+justify-content: space-evenly;
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+z-index: 1000; /* ✅ So it stays above other content */
+background-color: black;
+padding: 10px 0;
+box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional shadow */
+align-items: center;
+
+
+
+}
+.navbar2{
+   
+display: flex;
+flex-wrap: wrap;
+justify-content: space-evenly;
+align-items: center;
+width: 100%;
+
+
+
+
+
+}
+
+
+
+#logo{
+    width: 19vw;
+    height: 19vh;
+    
+}
+
+
+.raleway {
+  font-family: "Raleway", sans-serif;
+  font-optical-sizing: auto;
+  font-weight:600;
+  font-style: normal;
+}
+
+.menu{
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  width: 60%;
+  justify-content: space-evenly;
+  color: rgb(244, 236, 236);
+  font-size:larger;
+  
+}
+.menu2:hover{
+   
+   
+    border-bottom: 3px solid rgb(83, 50, 215) ;
+}
+
+#home{
+     
+     background: linear-gradient(  black ,rgb(139, 123, 220),  black);
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     align-items: center;
+     height: 90vh;
+
+
+}
+.home{
+    background: linear-gradient( black rgb(139, 123, 220),  black);
+     display: flex;
+     flex-wrap: wrap;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     height: 90vh;
+
+}
+.buttons{
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 43vw;
+  height: 8vh;
+  font-size: large;
+ 
+
+ 
+}
+.button1{
+background-color: black;
+ border-radius: 20px; 
+ color:  white; 
+ border: 1px solid white; 
+ font-weight: 600;width: 50%;
+ border: 1px solid white;
+}
+
+.button1:hover{
+background-color: black;
+ border-radius: 20px; 
+ color:  rgb(233, 221, 221); 
+ border: 1px solid white; 
+ font-weight: 600;
+ width: 50%;
+ border: 1px solid white;
+ font-size: larger;
+ 
+}
+.button2{
+color: white;
+ border-radius: 20px;
+ background :  rgb(83, 50, 215);
+  font-weight: 600;
+  width: 45%; 
+  border: 1px solid white;
+}
+.button2:hover{
+  color: rgb(232, 219, 219);
+  border-radius: 20px;
+  background :  rgb(86, 55, 208); 
+  font-weight: 600;
+  width: 45%; 
+  border: 1px solid white;
+  font-size: larger;
+}
+
+.arrow-down {
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+  border-top: 10px solid white; /* The arrow color */
+}
+
+
+#about{
+     
+     background:black;
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     align-items: center;
+     height: 90vh;
+
+
+}
+
+.about{
+   background: black;
+     display: flex;
+     flex-wrap: wrap;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     height: 90vh;
+}
+
+.intro{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+
+}
+.info{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-items: center;
+  flex-direction: row;
+  width: 80vw;
+  color: white;
+  
+}
+
+.contact{
+   background: black;
+     display: flex;
+     flex-wrap: wrap;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+     height: 90vh;
+}
+
+#contact{
+    background:black;
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     align-items: center;
+     height: 90vh;
+
+}
+
+.coninfo{
+  background-color: white;
+  width: 45vw;
+  height: 63vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2vh;
+
+}
+
+.fa-linkedin{
+  font-size: xx-large;
+  color: blue;
+}
+
+.fa-github{
+  font-size: xx-large;
+  color: rgb(0, 0, 0);
+}
+
+.footer{
+   background: rgb(6, 6, 42);
+     display: flex;
+     flex-wrap: wrap;
+     /* flex-direction: row; */
+     justify-content: space-evenly;
+     align-items: center;
+     height: 20vh;
+     border-bottom: 1px solid gray;
+     
+    
+     
+}
+#footer{
+      background: rgb(6, 6, 42);
+     display: flex;
+     flex-wrap: wrap;
+     align-items: center;
+       justify-content: space-evenly;
+     color: grey;
+     height: 20vh;
+    
+}
+.menuu{
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 10vw;
+}
+
+#linkedin{
+  font-size: x-large;
+  color: gray;
+}
+
+#github{
+  font-size: x-large;
+  color: gray;
+}
+
+.icons{
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-between;
+  width: 4vw;
+
+}
+
+#footer2{
+    background: rgb(6, 6, 42);
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     align-items: center;
+     color: grey;
+     height: 15vh;
+     border-top: gray;
+}
+
+.footer2{
+   background: rgb(6, 6, 42);
+     display: flex;
+     flex-wrap: wrap;
+     justify-content: center;
+     align-items: center;
+     color: grey;
+     height: 15vh;
+     border-top: gray;
+}
